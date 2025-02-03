@@ -88,13 +88,9 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
+**Q1:** During our attempt at measuring the voltage via the D.C power supply and using the DMM, our readings were almost exactly if not within ±0.1 of one another. These two instruments agree because the D.C power supply outputs constant voltage and the DMM reads the direct voltage difference.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
-
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+**Q2:** When using the oscilloscope and DMM simultaneously and comparing their values they both agreed on their voltage values. The reason for that is the both measure electrical signals accurately in their own respected ways. Due to DC not changing over periods of time, the DMM and Oscilloscope should and did output the same voltage values.
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
