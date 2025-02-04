@@ -14,11 +14,13 @@ List materials used in the lab (not the testing equipment, but that used to buil
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
-1. What *YOU* did. How *YOU* did it.
+
 1. The first step of lab was to measure the real resistance of the four resistors using the DMM. In order to do this, we had to connect the black lead to the "COM" port and the red lead to the "VOhm" port that is directly to the right of the "COM" port. We then selected the "Ohms" setting for the multimeter dial. Then, we placed the leads on each end of the resistor to read the resistance. Below is a picture of measuring the resistance of a resistor:
 ![image](https://github.com/user-attachments/assets/58a6befb-62f2-4bf3-8204-d12cfdfd0ad3)
 Caption: Photo of the reading of the resistance of a resistor using DMM
 2. The next portion of this lab requires being able to calculate the the expected resistance, the minimum and maximum values within the tolerance, and also finding the resistance of the cables. The resistance of the cables can be found by setting the dial to "Ohms" and touching the probes of the red and black tips together. Below is an image of the formulas needed to calculate the expected resistance and the range with the tolerance: 
+![image](https://github.com/user-attachments/assets/170092e8-2b6c-4cea-a073-68fcd317c9fa)
+Caption: Formulas to calculate the minimum and maximum values of the range of a resistor with a given tolerance (in decimal form). 
 
 
 3. The third step of the lab involves gathering four capacitors and measuring the value of the capacitors. To measure the value of the capacitors, we will use the DMM. First, connect the black and red leads of DMM to the "COM" and "VOhms" output plugs. Then, set the multimeter dial to the ohms setting and press the yellow button located above the dial, this will display the capacitance in Farads. Lastly, touch the two leads to the legs of the capacitor and note the value on the multimeter. Make sure to use the correct settings on the DMM or an error code will show up with a loud beep. A photo of the capacitance of a capacitor being measured is below: 
@@ -52,10 +54,24 @@ This section deals with the method for obtaining your results. Make sure to be c
    
 # Test Results
 The results obtained for step 1 and step 2 of this lab are in the photo of the table below: 
-![image](https://github.com/user-attachments/assets/5da1d38e-8a84-4706-97b3-4ad9608ca4a7)
 
+![image](https://github.com/user-attachments/assets/5da1d38e-8a84-4706-97b3-4ad9608ca4a7)
 Caption: Table that reads the color code of resistor, expected resistance, minimum and maximum values within tolerance, measured resistance, and if the resistor was within the range or not. 
 
+The results obtained for the capacitance of the four resistors (results from steps 3 and 4) are in the table below: 
+
+![image](https://github.com/user-attachments/assets/f5629a8c-9629-4b9c-9c50-5690c72611a6)
+Caption: Table that includes the capacitor number, capacitor expected value, range of capacitance, and the measured value of the capacitor.
+ 
+The results for the fifth step of the procedure that involved using the D.C. Power Supply are listed below in a table format: 
+
+![image](https://github.com/user-attachments/assets/d0c8f92a-a644-46b0-a517-d197756cd028)
+Caption: Table 3 includes the current, voltage on the power supply, and the voltage read by the DMM. 
+
+The results for the sixth step of the procedure that involved the oscilloscope and function generator are listed below in the table:
+ 
+![image](https://github.com/user-attachments/assets/079b0fbd-25cf-4a46-bd19-c2499865e8c1)
+Caption: Table four shows the four different ways to find the amplitude and frequency of the function generator output, using multiple methods. The DMM reads the output voltage in RMS. The formula for RMS voltage is RMS = Vpeak/sqrt(2). 
 
 
 
