@@ -52,7 +52,8 @@ This section deals with the method for obtaining your results. Make sure to be c
    
 # Test Results
 The results obtained for step 1 and step 2 of this lab are in the photo of the table below: 
-![image](https://github.com/user-attachments/assets/946df1e4-d7ef-4214-a264-ee93186780c5)
+![image](https://github.com/user-attachments/assets/5da1d38e-8a84-4706-97b3-4ad9608ca4a7)
+
 Caption: Table that reads the color code of resistor, expected resistance, minimum and maximum values within tolerance, measured resistance, and if the resistor was within the range or not. 
 
 
