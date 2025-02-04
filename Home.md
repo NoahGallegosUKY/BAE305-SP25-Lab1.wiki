@@ -20,7 +20,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 
 Caption: Photo of the reading of the resistance of a resistor using DMM
 
-2. The next portion of this lab requires being able to calculate the the expected resistance, the minimum and maximum values within the tolerance, and also finding the resistance of the cables. The resistance of the cables can be found by setting the dial to "Ohms" and touching the probes of the red and black tips together. Below is an image of the formulas needed to calculate the range with the tolerance: 
+2. The next portion of this lab requires being able to calculate the the expected resistance, the minimum and maximum values within the tolerance, and also finding the resistance of the cables. The expected resistance can be found by using a resistor color code chart online and reading the bands on the resistor. The resistance of the cables can be found by setting the dial to "Ohms" and touching the probes of the red and black tips together. Below is an image of the formulas needed to calculate the range with the tolerance: 
 ![image](https://github.com/user-attachments/assets/170092e8-2b6c-4cea-a073-68fcd317c9fa)
 Caption: Formulas to calculate the minimum and maximum values of the range of a resistor with a given tolerance (in decimal form). 
 
