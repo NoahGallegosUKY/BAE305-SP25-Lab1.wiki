@@ -1,10 +1,10 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
 # Lab 1 – Knowing Your Instruments
-* By: Noah Gallegos, Kylar Kromer
+* By: Noah Gallegos, Kyler Kromer
 Submitted: 2/3/2025
 
 # Summary
-Lab goal; The objective of this lab was to become familiar with the use of common electrical components and circuit analysis tools. The equipment utilized included digital multimeters, oscilloscopes, function generators, and direct current power supplies. We explored the functions and capabilities of these devices to enhance our understanding of how they can be used to measure resistance and capacitance. For instance, the digital multimeter (DMM) has an internal mechanism that allows it to read only the root mean square (RMS) value of an AC voltage signal. With this newfound knowledge, we were able to verify the factory specifications of resistors and capacitors. From our efforts, we found that some of our resistors were not within the min and max values.
+Lab goal; The objective of this lab was to become familiar with the use of common electrical components and circuit analysis tools. The equipment utilized included digital multimeters, oscilloscopes, function generators, and direct current power supplies. We explored the functions and capabilities of these devices to enhance our understanding of how they can be used to measure resistance and capacitance. For instance, the digital multimeter (DMM) has an internal mechanism that allows it to read only the root mean square (RMS) value of an AC voltage signal. With this newfound knowledge, we were able to verify the factory specifications of resistors and capacitors. From our efforts, we found that some of our resistors were not within the range of tolerance.
 
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
@@ -15,29 +15,34 @@ Provide basic summary of steps performed in lab (**Do not copy and paste from la
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
 
-1. The first step of lab was to measure the real resistance of the four resistors using the DMM. In order to do this, we had to connect the black lead to the "COM" port and the red lead to the "VOhm" port that is directly to the right of the "COM" port. We then selected the "Ohms" setting for the multimeter dial. Then, we placed the leads on each end of the resistor to read the resistance. Below is a picture of measuring the resistance of a resistor:
+1. The first step of lab was to measure the real resistance of the four resistors using the DMM. Below is a picture of measuring the resistance of a resistor:
 ![image](https://github.com/user-attachments/assets/58a6befb-62f2-4bf3-8204-d12cfdfd0ad3)
+
 Caption: Photo of the reading of the resistance of a resistor using DMM
-2. The next portion of this lab requires being able to calculate the the expected resistance, the minimum and maximum values within the tolerance, and also finding the resistance of the cables. The resistance of the cables can be found by setting the dial to "Ohms" and touching the probes of the red and black tips together. Below is an image of the formulas needed to calculate the expected resistance and the range with the tolerance: 
+
+2. The next portion of this lab requires being able to calculate the the expected resistance, the minimum and maximum values within the tolerance, and also finding the resistance of the cables. The resistance of the cables can be found by setting the dial to "Ohms" and touching the probes of the red and black tips together. Below is an image of the formulas needed to calculate the range with the tolerance: 
 ![image](https://github.com/user-attachments/assets/170092e8-2b6c-4cea-a073-68fcd317c9fa)
 Caption: Formulas to calculate the minimum and maximum values of the range of a resistor with a given tolerance (in decimal form). 
 
 
-3. The third step of the lab involves gathering four capacitors and measuring the value of the capacitors. To measure the value of the capacitors, we will use the DMM. First, connect the black and red leads of DMM to the "COM" and "VOhms" output plugs. Then, set the multimeter dial to the ohms setting and press the yellow button located above the dial, this will display the capacitance in Farads. Lastly, touch the two leads to the legs of the capacitor and note the value on the multimeter. Make sure to use the correct settings on the DMM or an error code will show up with a loud beep. A photo of the capacitance of a capacitor being measured is below: 
+3. The third step of the lab involves gathering four capacitors and measuring the value of the capacitors. Make sure to use the correct settings on the DMM or an error code will show up with a loud beep. A photo of the capacitance of a capacitor being measured is below: 
 ![image](https://github.com/user-attachments/assets/3fbdcfb2-d473-4c0d-bad1-d50c969567d8)
 Caption: Photo of lab member measuring the capacitance of a capacitor
-4. You will also need to calculate the expected capacitance and the range of capacitance for the four capacitors. In order to do this, you must look up a capacitor code chart and read the numbers on the capacitor that match the chart. A formula for calculating the range of the capacitance is below: 
 
-5. The fifth step in this lab is to use the D.C. Power Supply to measure the output of the power supply. Make sure to plug in the D.C. Power Supply to and outlet and click the power on switch on the back. Next, using the two toggle scrolls that control the voltage and current, set the values to the desired values. For this lab, we will be using the lowest current setting (0.250A) and multiple voltages: +1.5V, +7.0V, +12.0V, 3.3/5.0V, and 12V. To connect the D.C. Power supply and the DMM, you must connect the black and red leads of the multimeter to the "COM" and "VOhm" ports and connect the leads (black to black, red to red) of the DMM to the probes from the D.C. Power Supply by using the clamps. To test the first 3 voltages (+1.5V, +7.0V, and +12.0V) you must have the red and black leads of the D.C. Power Supply plugged into the DC supply. Then, set the current to 0.250A and the voltages to the desired values. A photo below shows the setup and connections: 
+4. You will also need to calculate the expected capacitance and the range of capacitance for the four capacitors. In order to do this, you must look up a capacitor code chart and read the numbers on the capacitor that match the chart. A formula for calculating the range of the capacitance is below: 
+![image](https://github.com/user-attachments/assets/0c996b33-c8bd-4151-93e6-d1a7307e4151)
+Caption: Formula for computing minimum and maximum capacitance values within the range. 
+
+5. The fifth step in this lab is to use the D.C. Power Supply and DMM to measure the output of the power supply. Make sure to plug in the D.C. Power Supply to an outlet and click the power on switch on the back. Next, using the two toggle scrolls that control the voltage and current, set the values to the desired values. For this lab, we will be using the lowest current setting (0.250A) and multiple voltages: +1.5V, +7.0V, +12.0V, 3.3/5.0V, and 12V. To connect the D.C. Power supply and the DMM, you must connect the black and red leads of the multimeter to the "COM" and "VOhm" ports and connect the leads (black to black, red to red) of the DMM to the probes from the D.C. Power Supply by using the clamps. To test the first 3 voltages (+1.5V, +7.0V, and +12.0V) you must have the red and black leads of the D.C. Power Supply plugged into the DC supply. Then, set the current to 0.250A and the voltages to the desired values. To test the 3.3/5.0V and 12V, you must change the connections of the leads in the D.C. Power Supply to the area that says 3.3/5.0V and then next the 12.0V area. Make sure the dial of the DMM is set to voltage. A photo below shows the setup and connections: 
 ![image](https://github.com/user-attachments/assets/1f8dc5cb-db57-4578-870d-ca9d50e6510c)
 Caption: Photo of the connection between the DMM and the D.C. Power Supply. 
-6. The last portion of this lab deals with the function generator, oscilloscope, and the DMM. First, make sure to plug both the function generator and oscilloscope into the outlets and power them on with the switch. After this, using the breadboard and a 10k ohm resistor, connect the resistor to the output of the function generator and set the function generator to produce a 2kHz sine wave of maximum amplitude. Photos below show the overall connection and the function generator. First, you will need to use the cursors to make the sine wave readable. After this is complete, you will measure the amplitude and frequency using multiple methods. 
-    a. the first method includes counting the sqaures that show up on the oscilloscope to gather the total amplitude and voltage. 
-    b. the second method involves using the cursors. To do this, using the scroll toggles, scroll until the peak to peak line is shown, and chart that down. Then, complete this process using the horizontal scroll. 
-    c. Use the measurement button that will give both the frequency and amplitude to be written down. 
-    d. Use the DMM. In order to do this, connec
 
-7. Test out altering the frequency and amplitude of the sine wave and chart down the results. 
+6. The last portion of this lab deals with the function generator, oscilloscope, and the DMM. First, make sure to plug both the function generator and oscilloscope into the outlets and power them on with the switch. After this, using the breadboard and a 10k ohm resistor, connect the resistor to the output of the function generator and set the function generator to produce a 2kHz sine wave of maximum amplitude. Photos below show the overall connection and the function generator. Connect the D.C. Power Supply to the breadboard resistor too. First, you will need to use the cursors to make the sine wave readable. After this is complete, you will measure the amplitude and frequency using multiple methods. The first method includes counting the squares that show up on the oscilloscope to gather the total amplitude and voltage. The second method involves using the cursors. To do this, using the scroll toggles, scroll until the peak to peak line is shown, and chart that down. Then, complete this process using the horizontal scroll. The third method is using the measurement button that will give both the frequency and amplitude to be written down. This can be done by simply clicking the measurement button and recording the values.The last method is to use the DMM. In order to do this, connect the function generator leads to the power and ground on the breadboard, then connect the leads of the oscilloscope to the circuit along with the leads of the DMM to the circuit. The DMM dial must be set to voltage and AC in order to read the RMS value. A photo below shows the correct layout. 
+![image](https://github.com/user-attachments/assets/f5c3a31b-3fff-494b-9a12-52c3a9aaf7c4)
+Caption: Photo showing the connections between the function generator, breadboard, DMM, and oscilloscope. 
+
+7. Test out altering the frequency and amplitude of the sine wave and chart down the results.
+ 
 # Test Equipment
 1. Fluke 87 V DMM
 2. Oscilloscope Tektronix TS2012
@@ -45,18 +50,21 @@ Caption: Photo of the connection between the DMM and the D.C. Power Supply.
 4. Power Supply
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
+Procedure Step 1. To measure the real resistance of each resistor using the DMM, we had to connect the black lead to the "COM" port and the red lead to the "VOhm" port that is directly to the right of the "COM" port. We then selected the "Ohms" setting for the multimeter dial. Then, we placed the leads on each end of the resistor to read the resistance.
 
+Procedure Step 3: To measure the real capacitance of the capacitors, we will use the DMM. First, connect the black and red leads of DMM to the "COM" and "VOhms" output plugs. Then, set the multimeter dial to the ohms setting and press the yellow button located above the dial, this will display the capacitance in Farads. Lastly, touch the two leads to the legs of the capacitor and note the value on the multimeter.
 
+Procedure Step 5: In order to measure the voltage output from the D.C. Power Supply using the DMM, use the two toggle scrolls that control the voltage and current, set the values to the desired values. For this lab, we will be using the lowest current setting (0.250A) and multiple voltages: +1.5V, +7.0V, +12.0V, 3.3/5.0V, and 12V. To connect the D.C. Power supply and the DMM, you must connect the black and red leads of the multimeter to the "COM" and "VOhm" ports and connect the leads (black to black, red to red) of the DMM to the probes from the D.C. Power Supply by using the clamps. To test the first 3 voltages (+1.5V, +7.0V, and +12.0V) you must have the red and black leads of the D.C. Power Supply plugged into the DC supply. Then, set the current to 0.250A and the voltages to the desired values. To test the 3.3/5.0V and 12V, you must change the connections of the leads in the D.C. Power Supply to the area that says 3.3/5.0V and then next the 12.0V area.
+
+Procedure Step 6: 
+First, make sure to plug both the function generator and oscilloscope into the outlets and power them on with the switch. After this, using the breadboard and a 10k ohm resistor, connect the resistor to the output of the function generator and set the function generator to produce a 2kHz sine wave of maximum amplitude. Photos below show the overall connection and the function generator. Connect the D.C. Power Supply to the breadboard resistor too. Then, using the scrolls on the oscilloscope and buttons, you will be able to use the cursor to find the amplitude and frequency of the output. For the DMM reading, the DMM dial must be set to AC voltage, and the reading will display the voltage in an RMS value. 
   
    
 # Test Results
 The results obtained for step 1 and step 2 of this lab are in the photo of the table below: 
 
 ![image](https://github.com/user-attachments/assets/5da1d38e-8a84-4706-97b3-4ad9608ca4a7)
-Caption: Table that reads the color code of resistor, expected resistance, minimum and maximum values within tolerance, measured resistance, and if the resistor was within the range or not. 
+Caption: Table that reads the color code of resistor, expected resistance, minimum and maximum values within tolerance, measured resistance, and if the resistor was within the range or not. The resistance of the cables was found to be 0.03 Ohms. 
 
 The results obtained for the capacitance of the four resistors (results from steps 3 and 4) are in the table below: 
 
@@ -76,12 +84,13 @@ Caption: Table four shows the four different ways to find the amplitude and freq
 
 
 # Discussion
-**Q1:** During our attempt at measuring the voltage via the D.C power supply and using the DMM, our readings were almost exactly if not within ±0.1 of one another. These two instruments agree because the D.C power supply outputs constant voltage and the DMM reads the direct voltage difference.
+**Q1:** During our attempt at measuring the voltage via the D.C power supply and using the DMM, our readings were almost exactly if not within ±0.1 of one another. These two instruments agree because the D.C power supply outputs constant voltage and the DMM reads the direct voltage difference. The difference between the two could be due to the cables from the DMM or the DMM reader. Since the values were very close, it is likely due to the small voltage drop that occurs in the cables, which leads to a small difference between the D.C. Power Supply and the reading on the DMM. 
 
-**Q2:** When using the oscilloscope and DMM simultaneously and comparing their values they both agreed on their voltage values. The reason for that is the both measure electrical signals accurately in their own respected ways. Due to DC not changing over periods of time, the DMM and Oscilloscope should and did output the same voltage values.
+**Q2:** When using the oscilloscope and DMM simultaneously and comparing their values they both agreed on their voltage values. The reason for that is the both measure electrical signals accurately in their own respected ways. Due to DC not changing over periods of time, the DMM and Oscilloscope should and did output the same voltage values. There was a slight variation between the methods of measurement, but this can be accounted for by user error. In the first two types of measurement, the user had to estimate the number of boxes that the amplitude and frequency made up, and also where the peaks and how far one period of the sine wave was. For the measurement button, that was the exact amplitude and frequency and cut out the user error. For the measurement with the DMM, the value was read in RMS, but after converting to the Vpeak, the value was very close to the readings on the oscilloscope. 
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+In summary, this lab was used to compare real measurements to the mathematical expected values of multiple components we will be using this semester. We had to test multiple resistors and capacitors, and compare their real values to the expected values and see if they fell in the range of tolerance, in which around 50% of the resistors and capacitors we tested did. For the D.C. power supply readings, we were checking to see if the power that was being supplied to the system was the same amount the DMM was reading. In our findings, the D.C. Power Supply and DMM were reading very similar numbers, and the values were able to be accepted. For the last section of the lab, we were testing multiple methods of reading an oscilloscope, using user measurements and also measurements directly from the oscilloscope and the DMM. In our findings, the values between all four of the methods were similar, but the best method in our opinion was the measurement option on the oscilloscope and the DMM (even though the DMM read the voltage in RMS). These options knocked out user error as much as possible compared to the other methods. For the last question that mentions changing the amplitude and frequency to see how they affect the wave, the two properties are inversely related. Increasing amplitude makes the peaks of the sine wave larger and increasing the frequency makes the period shorter.  
+
+This lab does a very good job of teaching us the importance of measuring the real resistance, capacitance, voltage, and other values of electrical components. This lab shows that the values that are expected are not always the values that are being put out. In addition, this lab  teaches us multiple ways to measure amplitude and frequency, and will be a good tool going forward to be able to estimate and then check our estimates.  
